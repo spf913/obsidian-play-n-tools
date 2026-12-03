@@ -1,0 +1,10 @@
+{
+	"id": "play-n-tools",
+	"name": "Play n Tools",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Search hundreds of free browser games, calculators and learning tools from playntools.com, then open them or link them in your notes.",
+	"author": "Kamaljit Singh",
+	"authorUrl": "https://playntools.com",
+	"isDesktopOnly": false
+}
