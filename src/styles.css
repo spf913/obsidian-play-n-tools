@@ -1,0 +1,13 @@
+/* Play n Tools for Obsidian */
+.pnt-suggestion-title { display: flex; justify-content: space-between; gap: 8px; font-weight: var(--font-semibold); }
+.pnt-badge { font-weight: normal; font-size: var(--font-ui-smaller); color: var(--text-muted); white-space: nowrap; }
+.pnt-suggestion-note { font-size: var(--font-ui-smaller); color: var(--text-muted); }
+.pnt-view { display: flex; flex-direction: column; gap: 8px; }
+.pnt-search, .pnt-select { width: 100%; }
+.pnt-list { display: flex; flex-direction: column; gap: 4px; }
+.pnt-row { display: flex; align-items: stretch; gap: 4px; }
+.pnt-open { flex: 1; display: block; height: auto; text-align: left; white-space: normal; padding: 6px 8px; }
+.pnt-row-title { font-weight: var(--font-semibold); }
+.pnt-row-note { font-size: var(--font-ui-smaller); color: var(--text-muted); }
+.pnt-link { align-self: center; }
+.pnt-empty { color: var(--text-muted); padding: 8px; }
